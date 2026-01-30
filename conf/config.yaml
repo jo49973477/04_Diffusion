@@ -1,0 +1,5 @@
+defaults:
+  - trainer: default
+  - encoder: encoder
+  - decoder: decoder
+  - _self_
